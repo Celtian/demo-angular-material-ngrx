@@ -6,7 +6,7 @@ This file applies to the entire repository.
 
 This repository is a standalone Angular 22 application demonstrating Angular Material CRUD flows with NgRx Data and the JSONPlaceholder API.
 
-- Use Node `>=24 <26` and Bun `1.3.14`.
+- Use Node `>=24 <26` and Bun `1.4.5`.
 - Use Bun for dependency management and repository scripts.
 - The application uses standalone components, zoneless change detection, and `ChangeDetectionStrategy.OnPush`.
 - Routes lazy-load components and preserve list state in router query parameters.
