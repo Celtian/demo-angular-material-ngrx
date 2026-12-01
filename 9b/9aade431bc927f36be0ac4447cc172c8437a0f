@@ -1,0 +1,27 @@
+.github/workflows/main.yml
+  s_fe29a05e168e81::t_dcc6725e8011c5 30
+README.md
+  s_fe29a05e168e81::t_dcc6725e8011c5 14
+AGENTS.md
+  s_fe29a05e168e81::t_dcc6725e8011c5 9
+package.json
+  s_fe29a05e168e81::t_0491a020a64aa7 63-67,70-79,81
+  s_fe29a05e168e81::t_dcc6725e8011c5 86,89
+  s_fe29a05e168e81::t_3baff279e1e28a 28-37,40-45,49-50,53,56-58,61,83-84
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9b9aade431bc927f36be0ac4447cc172c8437a0f",
+  "prompts": {},
+  "sessions": {
+    "s_fe29a05e168e81": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a232a5-a05f-77f1-9dad-abe79f49affe",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Celtian <dominik.hladik@seznam.cz>"
+    }
+  }
+}
